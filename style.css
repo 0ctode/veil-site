@@ -1,0 +1,34 @@
+:root{
+  --ink:#0c0b0a;
+  --cand:#f0e9d8;
+  --muted:#a39d8d;
+  --line:#26241f;
+  --accent:#c8001a;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:radial-gradient(120% 80% at 50% 0%, #161412 0%, #0c0b0a 60%);
+  color:var(--cand);
+  font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  min-height:100vh;
+}
+.wrap{max-width:680px;margin:0 auto;padding:64px 24px 96px}
+header{text-align:center;margin-bottom:48px}
+.mark{font-size:30px;letter-spacing:14px;font-weight:600;color:var(--cand);text-decoration:none}
+nav{margin-top:18px;font-size:13px;letter-spacing:1px}
+nav a{color:var(--muted);text-decoration:none;margin:0 10px}
+nav a:hover{color:var(--cand)}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:28px;letter-spacing:.5px;margin:0 0 4px}
+h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:20px;margin:40px 0 10px;color:var(--cand)}
+.lang{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin:0 0 28px}
+p{color:#d8d1c1;margin:0 0 14px}
+.muted{color:var(--muted);font-size:13px}
+a{color:var(--cand)}
+.sep{height:1px;background:var(--line);margin:56px 0}
+.tag{color:var(--muted);font-size:14px;margin-top:6px}
+.warn{border:1px solid var(--line);padding:14px 16px;color:var(--muted);font-size:13px;margin:24px 0}
+footer{text-align:center;color:var(--muted);font-size:12px;margin-top:64px;letter-spacing:.5px}
+.glow{display:block;width:10px;height:10px;border-radius:50%;background:var(--accent);
+  box-shadow:0 0 24px 8px rgba(200,0,26,.55);margin:0 auto 36px}
